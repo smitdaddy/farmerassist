@@ -1,0 +1,9 @@
+[
+  {
+    "filename": "sample_crop_guide.pdf",
+    "crop": "wheat",
+    "region": "Maharashtra",
+    "version": "2024-10",
+    "source": "https://example.gov.in/wheat-guide.pdf"
+  }
+]

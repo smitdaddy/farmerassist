@@ -1,0 +1,9 @@
+.env
+.env
+__pycache__/
+*.pyc
+.DS_Store
+data/vector_store/
+data/raw_pdfs/
+
+.env
